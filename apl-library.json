@@ -1,0 +1,20 @@
+{
+  "name": "zksync2",
+  "package": "zksync2",
+  "version": "1.0.0",
+  "title": "مكتبة zksync2 — مكتبة zksync2 للغة APL للغة APL",
+  "description": "مكتبة zksync2 للغة APL. كلمات عربية للغة APL تلف حزمة zksync2.",
+  "entry": "zksync2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zksync2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zksync2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zksync2"
+}
